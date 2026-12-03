@@ -1,7 +1,9 @@
-# Git commands
-# ========================
+# wap to return the length of each word
 
-# git status
-# git init  >> to initialize git in the current directory
-# git add . >> adds all the untracked files in the folder to the staging area
-# git add <filename> >>> adds the specific filename to the staging area
+text = "python is a programming language"
+
+words = text.split()
+
+new = {i:len(i) for i in words}
+
+print(new)
